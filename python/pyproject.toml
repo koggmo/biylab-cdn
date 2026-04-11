@@ -27,5 +27,5 @@ packages = ["src/cdn_proxy"]
 [dependency-groups]
 dev = [
     "pytest>=8.0",
-    "ruff>=0.11",
+    "ruff>=0.15.10",
 ]
